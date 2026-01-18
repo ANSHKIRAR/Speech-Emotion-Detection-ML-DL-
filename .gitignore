@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+.venv_app/
+.venv_tf/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset (optional – recommended)
+dataset/
+raw_ravdess/
+
+# Model & cache files (optional – push only if required)
+features_cache.npz
+
+# OS files
+.DS_Store
+Thumbs.db

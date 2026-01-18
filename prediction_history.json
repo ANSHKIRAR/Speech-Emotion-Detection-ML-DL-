@@ -1,0 +1,40 @@
+[
+  {
+    "filename": "03-01-07-01-02-01-24.wav",
+    "predicted_emotion": "disgust",
+    "top_3": [
+      {
+        "emotion": "disgust",
+        "confidence": 0.9977905750274658
+      },
+      {
+        "emotion": "sad",
+        "confidence": 0.0012687189737334847
+      },
+      {
+        "emotion": "fearful",
+        "confidence": 0.000880879582837224
+      }
+    ],
+    "timestamp": "2025-11-26T03:05:47.863120"
+  },
+  {
+    "filename": "03-01-02-01-01-01-24.wav",
+    "predicted_emotion": "calm",
+    "top_3": [
+      {
+        "emotion": "calm",
+        "confidence": 0.9870657920837402
+      },
+      {
+        "emotion": "sad",
+        "confidence": 0.008169369772076607
+      },
+      {
+        "emotion": "neutral",
+        "confidence": 0.004736270755529404
+      }
+    ],
+    "timestamp": "2025-11-26T03:06:51.360410"
+  }
+]
